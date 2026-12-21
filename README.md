@@ -15,4 +15,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![YOLK](./yolk-cloth-sway.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="yolk-cloth-sway-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="yolk-cloth-sway.svg">
+  <img alt="YOLK" src="yolk-cloth-sway.svg">
+</picture>
